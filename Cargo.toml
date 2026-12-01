@@ -18,7 +18,7 @@ ironcore-search-helpers = "0.4"
 js-sys = "0.3"
 rand = "0.10"
 rand_chacha = "0.10"
-recrypt = { version = "0.16", features = ["wasm"], default-features = false }
+recrypt = { version = "0.17", features = ["wasm"], default-features = false }
 serde = "1"
 serde_derive = "1"
 # Must be kept in-sync with build.js and GitHub workflows
